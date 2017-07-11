@@ -1,0 +1,4 @@
+# Welcome to AGK3
+This is AGK3, the audio game kit for python3. The original aim of this repository was to update and streamline the library for the use of the author. It has since grown, and been released as open source. All credit goes to [Mason Armstrong](https://github.com/masonasons) for the original library, which can be found [here.](https://github.com/masonasons/agk.git)
+## Creating pages
+Please be aware that when creating pages on this wiki they are public. Do not spam the wiki with meaningless or useless information. Similarly, do not create blank pages or pages unrelated to the usage of code or example within this library.
